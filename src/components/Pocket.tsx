@@ -1,4 +1,12 @@
-export default function Pocket({ width = 129, height = 26, className = '' }: { width?: number; height?: number; className?: string }) {
+export default function Pocket({
+  width = 129,
+  height = 26,
+  className = ''
+}: {
+  width?: number;
+  height?: number;
+  className?: string;
+}) {
   return (
     <svg
       width={width}

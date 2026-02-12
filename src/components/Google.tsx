@@ -1,6 +1,19 @@
-export default function Google({ width = 128, height = 18, className = '' }: { width?: number; height?: number; className?: string }) {
+export default function Google({
+  width = 128,
+  height = 18,
+  className = ''
+}: {
+  width?: number;
+  height?: number;
+  className?: string;
+}) {
   return (
-    <svg width={width} height={height} viewBox='0 0 128 18' className={className} xmlns='http://www.w3.org/2000/svg'>
+    <svg
+      width={width}
+      height={height}
+      viewBox='0 0 128 18'
+      className={className}
+      xmlns='http://www.w3.org/2000/svg'>
       <defs>
         <filter id='a'>
           <feColorMatrix

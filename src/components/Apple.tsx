@@ -1,6 +1,19 @@
-export default function Apple({ width = 78, height = 29, className = '' }: { width?: number; height?: number; className?: string }) {
+export default function Apple({
+  width = 78,
+  height = 29,
+  className = ''
+}: {
+  width?: number;
+  height?: number;
+  className?: string;
+}) {
   return (
-    <svg width={width} height={height} viewBox='0 0 78 29' className={className} xmlns='http://www.w3.org/2000/svg'>
+    <svg
+      width={width}
+      height={height}
+      viewBox='0 0 78 29'
+      className={className}
+      xmlns='http://www.w3.org/2000/svg'>
       <defs>
         <filter id='a'>
           <feColorMatrix
